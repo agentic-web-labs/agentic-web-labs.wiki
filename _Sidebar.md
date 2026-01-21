@@ -1,0 +1,9 @@
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Core Concepts](Core-Concepts)
+- [Configuration](Configuration)
+- **Features**
+  - [MCP Servers](Feature-MCP-Servers)
+  - [WebMCP](Feature-WebMCP)
+  - [Workflows](Feature-Workflows)
+  - [MCP Inspector](Feature-MCP-Inspector)
