@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Evaluation Environment](Evaluation-Environment)
 - [Core Concepts](Core-Concepts)
 - [Configuration](Configuration)
 - **Features**
