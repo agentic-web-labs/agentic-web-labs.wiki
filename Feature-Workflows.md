@@ -13,7 +13,7 @@ The **Workflow Engine** allows you to move beyond simple chat interactions and b
 
 ## Creating a Workflow
 
-1.  Navigate to the **Workflows** tab in the **Options Page**.
+1.  Navigate to the **Workflow Composer** tab in the **Options Page** (under **Built-in AI**).
 2.  Click **New Workflow**.
 3.  **Visual Editor**: Drag and drop blocks to construct your logic flow.
     *   *Start Block*: Define input variables here.
