@@ -27,6 +27,10 @@ nvm use
 npm install -g pnpm
 ```
 
+## Evaluation Environment
+
+For a complete setup that enables Chrome's built-in AI APIs (Gemini Nano), please refer to the **[Evaluation Environment](Evaluation-Environment)** guide. It includes instructions on using the `chrome_launcher.sh` script to launch a properly configured Chrome instance.
+
 ## Installation
 
 1.  **Clone the repository**:
