@@ -4,6 +4,7 @@
 - [Core Concepts](Core-Concepts)
 - [Configuration](Configuration)
 - **Features**
+  - [Built-in AI](Feature-Built-in-AI)
   - [MCP Servers](Feature-MCP-Servers)
   - [WebMCP](Feature-WebMCP)
   - [Workflows](Feature-Workflows)
