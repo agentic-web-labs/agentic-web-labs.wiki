@@ -1,6 +1,6 @@
 # Evaluation Environment
 
-This guide details how to set up a comprehensive evaluation environment for the Agentic Web Learning Tool, specifically enabling the Chrome built-in AI APIs (Prompt API, Writer API, Rewriter API) which are essential for the extension's core functionality.
+This guide details how to set up a comprehensive evaluation environment for the Agentic Web Learning Tool, specifically enabling the Chrome built-in AI APIs (Prompt, Writer, Rewriter, Summarization, Translation, Language Detection, and Proofreader) which are essential for the extension's core functionality.
 
 ## Prerequisites
 
