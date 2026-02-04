@@ -21,6 +21,7 @@ The Agentic Web Learning Tool is a Chrome Extension designed to serve two primar
 *   **MCP Server Management**: Connect to and manage external MCP servers to extend your agent's capabilities.
 *   **WebMCP**: A browser-side implementation that exposes DOM elements and browser APIs as tools to the agent.
 *   **Workflow Engine**: Create and execute automated workflows directly in the browser.
+*   **Built-in AI Playgrounds**: Experiment with Chrome's on-device models (Gemini Nano) for text generation, summarization, translation, and more.
 *   **MCP Inspector**: Debug and inspect the state of your agents and tools.
 
 ## Documentation Structure
@@ -28,4 +29,4 @@ The Agentic Web Learning Tool is a Chrome Extension designed to serve two primar
 *   **[Getting Started](Getting-Started)**: Installation and setup instructions.
 *   **[Core Concepts](Core-Concepts)**: Deep dive into Agentic Web, MCP, and WebMCP.
 *   **[Configuration](Configuration)**: Setting up LLM providers and options.
-*   **Features**: Detailed guides on [MCP Servers](Feature-MCP-Servers), [WebMCP](Feature-WebMCP), [Workflows](Feature-Workflows), and [MCP Inspector](Feature-MCP-Inspector).
+*   **Features**: Detailed guides on [MCP Servers](Feature-MCP-Servers), [WebMCP](Feature-WebMCP), [Built-in AI](Feature-Built-in-AI), [Workflows](Feature-Workflows), and [MCP Inspector](Feature-MCP-Inspector).
