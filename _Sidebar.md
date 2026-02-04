@@ -5,7 +5,7 @@
 - [Configuration](Configuration)
 - **Features**
   - [MCP Servers](Feature-MCP-Servers)
-  - [WebMCP](Feature-WebMCP)
-  - [Workflows](Feature-Workflows)
-  - [Built-in AI](Feature-Built-in-AI)
   - [MCP Inspector](Feature-MCP-Inspector)
+  - [WebMCP](Feature-WebMCP)
+  - [Built-in AI](Feature-Built-in-AI)
+  - [Workflows](Feature-Workflows)
