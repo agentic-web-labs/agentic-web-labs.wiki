@@ -16,11 +16,11 @@ The **Model Context Protocol (MCP)** is an open standard that enables AI models 
 
 *   **Standardization**: Instead of writing custom integration code for every data source (GitHub, Google Drive, PostgreSQL), MCP provides a universal language.
 *   **Client-Host-Server**:
-    *   **Host**: The application where the AI lives (in this case, the **Chrome Extension**).
+    *   **Host**: The application where the AI lives (in this case, the **Chrome Extension**'s Service Worker acts as the central Hub).
     *   **Server**: The provider of tools or resources (e.g., a local file system server, a database server).
     *   **Client**: The connector that speaks the protocol.
 
-In this extension, the **Side Panel** acts as the MCP Client, allowing the LLM to call tools provided by any connected MCP Server.
+In this extension, the **Side Panel** interfaces as the MCP Client, allowing the LLM to call tools provided by any connected MCP Server via the central Service Worker.
 
 ## WebMCP
 
@@ -30,14 +30,14 @@ While standard MCP connects to *external* systems, WebMCP connects the agent to 
 
 ### How it works:
 1.  **Polyfill**: The extension injects a lightweight script (`webmcp-polyfill.js`) into the webpage.
-2.  **Tool Exposure**: This script identifies interactive elements (buttons, forms) and exposes them as "Tools" to the agent.
-3.  **Bridge**: When the agent decides to "click a button", the instruction is sent from the Side Panel (Extension World) to the Content Script (Isolated World) and finally to the Page (Main World) to execute the event.
+2.  **Tool Exposure**: The extension exposes browser capabilities (DOM extraction, script execution) and user-defined scripts/workflows as "Tools" to the agent.
+3.  **Bridge**: When the agent decides to act, the instruction is sent from the Side Panel (Extension World) to the Service Worker (Host), then to the Content Script (Isolated World), and finally to the Page (Main World) to execute the event.
 
-This allows the agent to "see" the page as a collection of executable functions (e.g., `click_login_button()`, `extract_article_text()`).
+This allows the agent to interact with the page using structured tools (e.g., `dom_extract_structure()`, `execute_script()`).
 
 ## Workflow Engine
 
 The **Workflow Engine** is the orchestration layer. While an LLM can decide what to do next, the Workflow Engine allows you to:
 *   **Chain Actions**: Define a rigid or semi-rigid sequence of steps.
 *   **Automate**: Run these sequences without constant human prompting.
-*   **Hybrid Execution**: Mix deterministic code steps (Javascript) with probabilistic AI decisions.
+*   **Hybrid Execution**: Mix deterministic code steps (JavaScript, Loops, Conditions, Data Transformers) with probabilistic AI decisions.
