@@ -14,20 +14,15 @@ WebMCP operates by injecting a **Polyfill** into every page you visit. This poly
     *   *Example*: A search button might become a tool named `click_search_btn_45` with a description "Click the Search button".
 3.  **Action Execution**: When the agent calls one of these tools, WebMCP executes the corresponding JavaScript event (click, focus, input) on the page.
 
+Additionally, WebMCP bridges **Browser APIs** to the agent, allowing it to interact with the browser itself (Tabs, History, Storage) rather than just the page content.
+
 ## The WebMCP Tab (Options)
 
 In the **Options Page**, the **WebMCP Tools** tab allows you to manage the tools available to your agent.
 
-*   **Manage Tools**: Enable or disable specific categories of WebMCP tools.
+*   **Manage Tools**: Enable or disable specific categories of built-in tools, including **DOM Extraction** and **Browser Tools** (History, Tabs, Scripting, etc.).
+*   **Workflows**: Enable automation workflows created in the **Workflow Composer** to be used as tools on webpages.
 *   **Custom Scripts**: Create and manage custom "User Tools" (JavaScript snippets) that the agent can execute on specific pages.
-
-## Usage in Chat
-
-You generally don't need to configure WebMCP; it runs automatically.
-
-*   **Extraction**: "Read the content of the main article." (WebMCP finds the article container and extracts text).
-*   **Navigation**: "Go to the pricing page." (WebMCP finds the 'Pricing' link and clicks it).
-*   **Forms**: "Search for 'AI agents'." (WebMCP finds the search input, types the query, and submits).
 
 ## Limitations
 
