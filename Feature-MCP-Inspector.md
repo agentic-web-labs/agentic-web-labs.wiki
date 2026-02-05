@@ -11,8 +11,15 @@ The **MCP Inspector** is located in the **Options Page**.
 
 ## Features
 
-*   **Request/Response Log**: See the exact JSON-RPC messages exchanged between the Client and Servers.
-*   **Tool List**: Verify which tools are currently registered and available to the agent.
-*   **Prompt Testing**: Manually trigger prompts or tools to verify their behavior.
+* **Resources**: Inspect available resources and templates, and manage subscriptions.
+* **Prompts**: List and execute server-provided prompts with custom arguments.
+* **Tools**: Explore registered tools and execute them with JSON input validation.
+* **Sampling**: Review and approve "Human-in-the-loop" sampling requests.
+* **Elicitations**: Handle elicitation requests from the server.
+* **Roots**: Configure and manage file system roots exposed to the server.
+* **Auth**: Debug and test authentication flows (e.g., OAuth).
+* **Metadata**: View and update client session metadata.
+* **Ping**: Send manual ping requests to verify server connectivity.
+* **History & Notifications**: A persistent, resizable pane showing the full JSON-RPC message log and server notifications.
 
-*Note: A native Chrome Developer Tools (F12) panel is also present but currently serves as a placeholder for future deeper integration.*
+_Note: A native Chrome Developer Tools panel is also available, offering 'Tools' and 'Inspector' views for event monitoring._
