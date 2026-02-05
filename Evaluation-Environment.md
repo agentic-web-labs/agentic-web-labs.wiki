@@ -54,8 +54,10 @@ Use the `chrome-ai` command to launch a specific instance of Chrome. This comman
 *   Enables flags like `PromptApiForGeminiNano`, `WriterApiForGeminiNano`, etc.
 *   Opens a remote debugging port (default: 9222).
 
+You can pass additional Chrome flags or URLs as arguments.
+
 ```bash
-chrome-ai
+chrome-ai [url] [flags]
 ```
 
 *Note: The first time you use a feature, Chrome may need to download the Gemini Nano model in the background. This can take a few minutes.*
@@ -84,7 +86,7 @@ If you need to connect to local MCP servers, you can use the `chrome-mcp-proxy` 
 
 ```bash
 # In a new terminal (ensure the launcher is sourced)
-chrome-mcp-proxy
+chrome-mcp-proxy [debug_port]
 ```
 
-This typically runs on port 4000 and connects to the Chrome instance on port 9222.
+This typically runs on port 4000 and connects to the Chrome instance on port 9222 (default). If `chrome-ai` launched on a different port (check its output), pass it as the argument (e.g., `chrome-mcp-proxy 9223`).
