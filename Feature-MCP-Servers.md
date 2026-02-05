@@ -12,23 +12,25 @@ Examples include:
 
 ## Managing Servers
 
-You can manage your connected servers from the **Options Page** under the **MCP Servers** tab.
+You can manage your connected servers from the **Options Page** in the sidebar under **MCP** > **MCP Servers**.
 
 ### Adding a Server
 
 1.  Click **New Server**.
-2.  **Server Nickname**: Give your server a recognizable name.
-3.  **MCP Server URL**: Enter the URL where your MCP server is running (e.g., `http://localhost:3000/mcp`).
-    *   *Note: Currently, the extension only supports **Streamable HTTP** transport. You must run your MCP server independently (e.g., in a terminal) and expose it via HTTP.*
-4.  **Authorisation Token**: (Optional) If your server requires a bearer token.
-5.  Click **Save**.
+2.  **Server Name**: Give your server a recognizable name.
+3.  **Transport Type**: Select **Streamable HTTP** or **SSE**.
+4.  **URL**: Enter the URL where your MCP server is running (e.g., `http://localhost:3000/mcp`).
+5.  **Connection Type**: Choose **Direct** or **Via Proxy** depending on your network setup.
+6.  **Authentication**: (Optional) Expand to configure **Custom Headers** (e.g., Authorization tokens) or **OAuth 2.0** flow.
+7.  Click **Connect**.
 
 ### Server Status
 
-The dashboard shows the status of each server:
-*   **Connected**: The extension is successfully communicating with the server.
-*   **Disconnected**: The connection failed or was closed.
-*   **Tools Count**: How many tools this server is providing to your agent.
+The dashboard shows the status of each server card:
+*   **Status Indicator**: Displays the number of available tools or an error icon.
+*   **Connect/Disconnect**: Toggle the connection to the server.
+*   **Inspect**: Opens the **MCP Inspector** to debug the server connection and tools.
+*   **Edit**: Modify the server configuration.
 
 ## Using MCP Tools in Chat
 
