@@ -8,7 +8,7 @@ The **API Status** tab (under **Built-in AI** in the Options page) is your comma
 
 * **Model Availability**: Shows which APIs (Prompt, Writer, Rewriter, Summarizer, etc.) are available on your system.
 * **Download Status**: If a model requires downloading, this dashboard allows you to trigger the download and monitor progress.
-* **Troubleshooting**: Provides status indicators (Ready, Error, After Download) to help diagnose environment issues.
+* **Troubleshooting**: Provides status indicators (Ready, Not Available, Needs Download) and direct links to `chrome://flags` and `chrome://components` to diagnose environment issues.
 
 ## Playgrounds
 
@@ -21,23 +21,22 @@ The extension includes a suite of "Playgrounds" designed to let you experiment w
 * **Features**:
   * Set custom **System Prompts**.
   * Adjust **Temperature** and **Top K** parameters.
-  * View token usage statistics.
+  * View token usage statistics (Context Window, Tokens Used).
 
 ### Writer's Studio
 
 * **API**: Writer API & Rewriter API
-* **Description**: Tools for generating and refining text.
+* **Description**: Tools for generating and refining text, including **Shared Context** support.
 * **Features**:
-  * **Writer**: Generate new content based on a prompt.
-  * **Rewriter**: Refine existing text with options for **Tone** (Formal, Casual) and **Length** (Short, Long).
-  * _Note_: Options are strictly typed to match Chrome's API capabilities.
+  * **Writer**: Generate new content with options for **Tone** (Neutral, Formal, Casual), **Length** (Short, Medium, Long), and **Format** (Markdown, Plain Text).
+  * **Rewriter**: Refine existing text with options for **Tone** (As Is, More Formal, More Casual), **Length** (As Is, Shorter, Longer), and **Format** (As Is, Markdown, Plain Text).
 
 ### Summarization Station
 
 * **API**: Summarization API
 * **Description**: Summarize long blocks of text.
 * **Features**:
-  * Choose summary **Type** (Key Points, Teaser, Headline, Abstract).
+  * Choose summary **Type** (Key Points, TL;DR, Teaser, Headline).
   * Select **Format** (Markdown, Plain Text).
   * Adjust **Length** (Short, Medium, Long).
 
@@ -46,15 +45,19 @@ The extension includes a suite of "Playgrounds" designed to let you experiment w
 * **API**: Translation API & Language Detection API
 * **Description**: On-device language tools.
 * **Features**:
-  * **Detect**: Identify the language of input text.
+  * **Detect**: Identify the language of input text with confidence scores.
   * **Translate**: Translate text between supported language pairs.
-  * _Note_: Target languages rely on currently installed language packs.
+  * **Source**: Supports **Auto-Detect** or manual selection.
+  * _Note_: Supports a fixed set of 13 languages (English, Spanish, Japanese, French, German, Chinese, Hindi, Portuguese, Russian, Italian, Korean, Turkish, Vietnamese).
 
 ### Proofreader
 
 * **API**: Proofreader API
 * **Description**: Checks text for grammar and spelling errors.
-* **Limitations**: Currently restricted to **English** input due to API limitations.
+* **Features**:
+  * **Configuration**: Toggle **Include Error Types** and **Include Explanations**.
+  * **Review**: View original vs corrected text with detailed explanations.
+  * **Limitations**: Currently restricted to **English** input due to API limitations.
 
 ## Setup
 
