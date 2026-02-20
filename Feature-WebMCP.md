@@ -20,9 +20,17 @@ Additionally, WebMCP bridges **Browser APIs** to the agent, allowing it to inter
 
 In the **Options Page**, the **WebMCP Tools** tab allows you to manage the tools available to your agent.
 
+![WebMCP Tools](images/webmcp-tools.png)
+
 *   **Manage Tools**: Enable or disable specific categories of built-in tools, including **DOM Extraction** and **Browser Tools** (History, Tabs, Scripting, etc.).
 *   **Workflows**: Enable automation workflows created in the **Workflow Composer** to be used as tools on webpages.
-*   **Custom Scripts**: Create and manage custom "User Tools" (JavaScript snippets) that the agent can execute on specific pages.
+*   **User Tools**: Create and manage custom tools (JavaScript snippets) that the agent can execute on specific pages.
+
+## Debugging
+
+The best way to see what WebMCP is doing on the current page is to use the **Chrome DevTools Panel**.
+This panel lists every tool that WebMCP has generated for the page, and allows you to manually run them to verify their functionality.
+See the **[MCP Inspector & DevTools](Feature-MCP-Inspector)** guide for details.
 
 ## Limitations
 
