@@ -6,6 +6,8 @@ The Agentic Web Learning Tool integrates deeply with Chrome's **Built-in AI** ca
 
 The **API Status** tab (under **Built-in AI** in the Options page) is your command center for knowing the status of local models.
 
+![API Status Dashboard](images/api-status.png)
+
 * **Model Availability**: Shows which APIs (Prompt, Writer, Rewriter, Summarizer, etc.) are available on your system.
 * **Download Status**: If a model requires downloading, this dashboard allows you to trigger the download and monitor progress.
 * **Troubleshooting**: Provides status indicators (Ready, Not Available, Needs Download) and direct links to `chrome://flags` and `chrome://components` to diagnose environment issues.
@@ -16,6 +18,8 @@ The extension includes a suite of "Playgrounds" designed to let you experiment w
 
 ### Prompt Lab
 
+![Prompt Lab](images/prompt-lab.png)
+
 * **API**: Prompt API (Language Model)
 * **Description**: A chat interface for interacting with the Gemini Nano model.
 * **Features**:
@@ -25,6 +29,8 @@ The extension includes a suite of "Playgrounds" designed to let you experiment w
 
 ### Writer's Studio
 
+![Writer's Studio](images/writers-studio.png)
+
 * **API**: Writer API & Rewriter API
 * **Description**: Tools for generating and refining text, including **Shared Context** support.
 * **Features**:
@@ -32,6 +38,8 @@ The extension includes a suite of "Playgrounds" designed to let you experiment w
   * **Rewriter**: Refine existing text with options for **Tone** (As Is, More Formal, More Casual), **Length** (As Is, Shorter, Longer), and **Format** (As Is, Markdown, Plain Text).
 
 ### Summarization Station
+
+![Summarization Station](images/summarization-station.png)
 
 * **API**: Summarization API
 * **Description**: Summarize long blocks of text.
@@ -42,6 +50,8 @@ The extension includes a suite of "Playgrounds" designed to let you experiment w
 
 ### Polyglot Panel
 
+![Polyglot Panel](images/polyglot-panel.png)
+
 * **API**: Translation API & Language Detection API
 * **Description**: On-device language tools.
 * **Features**:
@@ -51,6 +61,8 @@ The extension includes a suite of "Playgrounds" designed to let you experiment w
   * _Note_: Supports a fixed set of 13 languages (English, Spanish, Japanese, French, German, Chinese, Hindi, Portuguese, Russian, Italian, Korean, Turkish, Vietnamese).
 
 ### Proofreader
+
+![Proofreader](images/proofreader.png)
 
 * **API**: Proofreader API
 * **Description**: Checks text for grammar and spelling errors.
