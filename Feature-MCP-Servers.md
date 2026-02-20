@@ -14,6 +14,8 @@ Examples include:
 
 You can manage your connected servers from the **Options Page** in the sidebar under **MCP** > **MCP Servers**.
 
+![MCP Servers](images/mcp-servers.png)
+
 ### Adding a Server
 
 1.  Click **New Server**.
