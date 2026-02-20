@@ -21,6 +21,8 @@ The **Workflow Engine** allows you to move beyond simple chat interactions and b
     *   *Action Blocks*: Connect nodes from the library (AI, I/O, Logic, etc.) to define the sequence.
 4.  **Save**: Give your workflow a descriptive name and configure allowed domains.
 
+![Workflow Composer](images/workflow-composer.png)
+
 ## Running a Workflow
 
 1.  Open the **Side Panel** on any webpage.
