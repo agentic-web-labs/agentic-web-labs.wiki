@@ -54,7 +54,7 @@ The Workflow Composer supports a wide range of node types:
 *   **Tooltip**: Displays a tooltip on the page.
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-options-workflow-composer.png -->
-![Workflow Composer](images/options-workflow-composer.png)
+![Workflow Composer](images/2026-04-04-20-17-options-workflow-composer.png)
 
 ## Creating a Workflow
 

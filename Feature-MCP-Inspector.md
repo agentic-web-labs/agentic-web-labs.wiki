@@ -26,7 +26,7 @@ The MCP Inspector tab is **hidden by default** — it activates when you click t
 *   **Model Provider Configuration**: Configure API keys for sampling requests (supports Anthropic, Google, and OpenAI models).
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-options-mcp-inspector.png -->
-![MCP Inspector — Options Page](images/options-mcp-inspector.png)
+![MCP Inspector — Options Page](images/2026-04-04-19-28-options-mcp-inspector.png)
 
 ## Chrome DevTools Panel
 
@@ -56,4 +56,4 @@ The DevTools panel includes a code editor with debugging support:
 *   **Responsive Layout**: The DevTools panel includes a collapsible sidebar for navigation on smaller viewports.
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-devtools-panel.png -->
-![DevTools panel](images/devtools-panel.png)
+![DevTools panel](images/2026-04-04-19-30-devtools-panel.png)

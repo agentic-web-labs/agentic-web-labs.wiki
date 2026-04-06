@@ -26,14 +26,14 @@ The **API Status** tab (under **Built-in AI** in the Options page) displays the 
 *   **Not Enabled**: The required Chrome flag is not enabled.
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-options-api-status.png -->
-![API Status tab](images/options-api-status.png)
+![API Status tab](images/2026-04-04-19-29-options-api-status.png)
 
 ## API Playgrounds
 
 The **API Playgrounds** tab provides interactive environments for experimenting with each Built-in AI API.
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-options-api-playgrounds.png -->
-![API Playgrounds overview](images/options-api-playgrounds.png)
+![API Playgrounds overview](images/2026-04-04-19-29-options-api-playgrounds.png)
 
 ### Prompt Lab
 
@@ -46,7 +46,7 @@ The Prompt Lab lets you experiment with the **Prompt API** for general-purpose l
 *   **Expected Output Languages**: Specify which languages the model should respond in.
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-playground-prompt-lab.png -->
-![Prompt Lab playground](images/playground-prompt-lab.png)
+![Prompt Lab playground](images/2026-04-04-19-29-playground-prompt-lab.png)
 
 ### Writer's Studio
 
@@ -57,7 +57,7 @@ The Writer's Studio provides access to both the **Writer API** and the **Rewrite
 *   **Output Language**: Select the language for generated content (English, Spanish, Japanese).
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-playground-writers-studio.png -->
-![Writer's Studio playground](images/playground-writers-studio.png)
+![Writer's Studio playground](images/2026-04-04-19-29-playground-writers-studio.png)
 
 ### Summarization Station
 
@@ -71,7 +71,7 @@ The Summarization Station lets you test the **Summarizer API** with various stra
 *   **Shared Context**: Provide additional context to guide the summarization.
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-playground-summarization-station.png -->
-![Summarization Station playground](images/playground-summarization-station.png)
+![Summarization Station playground](images/2026-04-04-19-29-playground-summarization-station.png)
 
 ### Polyglot Panel
 
@@ -82,7 +82,7 @@ The Polyglot Panel provides access to the **Translator API** and **Language Dete
 *   **Auto-detect Source**: Use the Language Detector to automatically determine the source language before translating.
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-playground-polyglot-panel.png -->
-![Polyglot Panel playground](images/playground-polyglot-panel.png)
+![Polyglot Panel playground](images/2026-04-04-19-29-playground-polyglot-panel.png)
 
 ### Proofreader
 
@@ -91,7 +91,7 @@ The Proofreader playground tests the **Proofreader API** for spelling and gramma
 *   **Expected Input Languages**: Specify the language(s) of the text to proofread.
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-playground-proofreader.png -->
-![Proofreader playground](images/playground-proofreader.png)
+![Proofreader playground](images/2026-04-04-19-29-playground-proofreader.png)
 
 ## Language Configuration
 

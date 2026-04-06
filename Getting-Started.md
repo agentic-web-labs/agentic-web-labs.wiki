@@ -78,4 +78,4 @@ Once installed, you should see the Agentic Web Learning Tool icon in your toolba
 3.  Right-click the extension icon and select **Options** to access the full settings dashboard.
 
 <!-- Screenshot: YYYY-MM-DD-HH-mm-side-panel-chat.png -->
-![Side Panel chat interface](images/side-panel-chat.png)
+![Side Panel chat interface](images/2026-04-04-19-30-side-panel-chat.png)
