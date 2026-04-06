@@ -19,14 +19,19 @@ The Agentic Web Learning Tool is a Chrome Extension designed to serve two primar
 
 *   **Side Panel Chat Interface**: Interact with LLMs directly within the browser, utilizing context from the current page.
 *   **MCP Server Management**: Connect to and manage external MCP servers to extend your agent's capabilities.
-*   **WebMCP**: A browser-side implementation that exposes DOM elements and browser APIs as tools to the agent.
-*   **Workflow Engine**: Create and execute automated workflows directly in the browser.
-*   **Built-in AI Playgrounds**: Experiment with Chrome's on-device models (Gemini Nano) for text generation, summarization, translation, and more.
-*   **MCP Inspector**: Debug and inspect the state of your agents and tools.
+*   **WebMCP & Chrome API Tools**: A browser-side implementation that exposes DOM elements as tools to the agent, plus Chrome API tools for tab management, history, scripting, storage, and more — including experimental cross-document tool execution.
+*   **Built-in AI**: Leverage Chrome's on-device Gemini Nano model through the Prompt, Writer, Rewriter, Summarizer, Proofreader, Translator, and Language Detector APIs — with interactive playgrounds for each.
+*   **Multi-Provider Support**: Connect to Browser AI (Gemini Nano), Anthropic, OpenAI, or Google Gemini — with Extended Thinking support for compatible models.
+*   **Workflow Engine**: Create and execute automated workflows with a visual node-based editor, including built-in demo workflows and support for DOM manipulation, loops, and all Built-in AI APIs.
+*   **MCP Inspector & DevTools**: Debug and inspect the state of your agents, tools, and breakpoints directly in Chrome DevTools.
+
+<!-- Screenshot: YYYY-MM-DD-HH-mm-side-panel-chat.png -->
+![Side Panel chat interface](images/side-panel-chat.png)
 
 ## Documentation Structure
 
 *   **[Getting Started](Getting-Started)**: Installation and setup instructions.
-*   **[Core Concepts](Core-Concepts)**: Deep dive into Agentic Web, MCP, and WebMCP.
+*   **[Evaluation Environment](Evaluation-Environment)**: Setting up Chrome with Built-in AI flags.
+*   **[Core Concepts](Core-Concepts)**: Deep dive into Agentic Web, MCP, WebMCP, and Built-in AI.
 *   **[Configuration](Configuration)**: Setting up LLM providers and options.
-*   **Features**: Detailed guides on [MCP Servers](Feature-MCP-Servers), [WebMCP](Feature-WebMCP), [Built-in AI](Feature-Built-in-AI), [Workflows](Feature-Workflows), and [MCP Inspector](Feature-MCP-Inspector).
+*   **Features**: Detailed guides on [Built-in AI](Feature-Built-in-AI), [MCP Servers](Feature-MCP-Servers), [WebMCP](Feature-WebMCP), [Workflows](Feature-Workflows), and [MCP Inspector](Feature-MCP-Inspector).

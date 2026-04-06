@@ -46,7 +46,7 @@ For a complete setup that enables Chrome's built-in AI APIs (Gemini Nano), pleas
 
 ## Building the Extension
 
-To build the extension for production (or valid loading into Chrome):
+To build the extension for production (or for loading into Chrome):
 
 ```bash
 pnpm build
@@ -74,5 +74,8 @@ pnpm dev
 Once installed, you should see the Agentic Web Learning Tool icon in your toolbar.
 
 1.  Click the extension icon to open the **Side Panel**.
-2.  You may need to configure an LLM Provider (like OpenAI or Anthropic) before you can start chatting. See [Configuration](Configuration) for details.
+2.  **Browser AI** (on-device Gemini Nano) is selected by default — you can start chatting immediately without configuring any API keys. To use cloud-based models (Anthropic, OpenAI, Gemini), see [Configuration](Configuration).
 3.  Right-click the extension icon and select **Options** to access the full settings dashboard.
+
+<!-- Screenshot: YYYY-MM-DD-HH-mm-side-panel-chat.png -->
+![Side Panel chat interface](images/side-panel-chat.png)

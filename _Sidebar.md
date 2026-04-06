@@ -4,8 +4,8 @@
 - [Core Concepts](Core-Concepts)
 - [Configuration](Configuration)
 - **Features**
-  - [MCP Servers](Feature-MCP-Servers)
-  - [MCP Inspector](Feature-MCP-Inspector)
-  - [WebMCP](Feature-WebMCP)
   - [Built-in AI](Feature-Built-in-AI)
+  - [MCP Servers](Feature-MCP-Servers)
+  - [WebMCP](Feature-WebMCP)
   - [Workflows](Feature-Workflows)
+  - [MCP Inspector](Feature-MCP-Inspector)
