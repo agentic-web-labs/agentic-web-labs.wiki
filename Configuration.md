@@ -19,8 +19,8 @@ The Agentic Web Learning Tool comes with **Browser AI** (Chrome's on-device Gemi
     *   **Prompt Commands**: Manage built-in and custom slash commands.
     *   **Settings** (Footer): Theme, log level, and data management (export/import/reset).
 
-<!-- Screenshot: YYYY-MM-DD-HH-mm-options-models.png -->
-![Options page — Models tab](images/2026-04-04-19-28-options-models.png)
+<!-- Screenshot: 2026-04-07-05-20-options-models.png -->
+![Options page — Models tab](images/2026-04-07-05-20-options-models.png)
 
 ## Model Providers
 
@@ -72,8 +72,8 @@ You can create your own commands with:
 *   **Description**: A short description shown in the command list.
 *   **Instructions**: The prompt template sent to the LLM. Use `$ARGUMENTS` as a placeholder for user-provided text.
 
-<!-- Screenshot: YYYY-MM-DD-HH-mm-options-prompt-commands.png -->
-![Prompt Commands tab](images/2026-04-04-19-30-options-prompt-commands.png)
+<!-- Screenshot: 2026-04-07-05-21-options-prompt-commands.png -->
+![Prompt Commands tab](images/2026-04-07-05-21-options-prompt-commands.png)
 
 ## General Settings
 
@@ -92,5 +92,5 @@ Access these settings by clicking **Settings** at the bottom of the sidebar.
 *   **Import Configuration**: Restore settings from a previously exported JSON file. Validates the file format and workflow schemas before importing.
 *   **Factory Reset**: Permanently deletes all local storage, API keys, and custom configurations, resetting the extension to its initial state.
 
-<!-- Screenshot: YYYY-MM-DD-HH-mm-options-settings.png -->
-![Settings tab](images/2026-04-04-19-30-options-settings.png)
+<!-- Screenshot: 2026-04-07-05-21-options-settings.png -->
+![Settings tab](images/2026-04-07-05-21-options-settings.png)

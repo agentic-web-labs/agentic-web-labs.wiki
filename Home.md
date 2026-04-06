@@ -25,8 +25,8 @@ The Agentic Web Learning Tool is a Chrome Extension designed to serve two primar
 *   **Workflow Engine**: Create and execute automated workflows with a visual node-based editor, including built-in demo workflows and support for DOM manipulation, loops, and all Built-in AI APIs.
 *   **MCP Inspector & DevTools**: Debug and inspect the state of your agents, tools, and breakpoints directly in Chrome DevTools.
 
-<!-- Screenshot: YYYY-MM-DD-HH-mm-side-panel-chat.png -->
-![Side Panel chat interface](images/2026-04-04-19-30-side-panel-chat.png)
+<!-- Screenshot: 2026-04-07-05-21-side-panel-chat.png -->
+![Side Panel chat interface](images/2026-04-07-05-21-side-panel-chat.png)
 
 ## Documentation Structure
 

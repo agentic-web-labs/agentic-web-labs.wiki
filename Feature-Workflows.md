@@ -53,8 +53,8 @@ The Workflow Composer supports a wide range of node types:
 *   **Text to Speech**: Reads text aloud using the browser's speech synthesis.
 *   **Tooltip**: Displays a tooltip on the page.
 
-<!-- Screenshot: YYYY-MM-DD-HH-mm-options-workflow-composer.png -->
-![Workflow Composer](images/2026-04-04-20-17-options-workflow-composer.png)
+<!-- Screenshot: 2026-04-07-05-21-options-workflow-composer.png -->
+![Workflow Composer](images/2026-04-07-05-21-options-workflow-composer.png)
 
 ## Creating a Workflow
 
