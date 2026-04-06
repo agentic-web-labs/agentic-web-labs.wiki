@@ -1,6 +1,6 @@
 # Evaluation Environment
 
-This guide details how to set up a comprehensive evaluation environment for the Agentic Web Learning Tool, specifically enabling the Chrome built-in AI APIs (Prompt, Writer, Rewriter, Summarization, Translation, Language Detection, and Proofreader) which are essential for the extension's core functionality.
+This guide details how to set up a comprehensive evaluation environment for the Agentic Web Learning Tool, specifically enabling the Chrome Built-in AI APIs (Prompt API, Writer API, Rewriter API, Summarizer API, Proofreader API, Translator API, and Language Detector API) which are essential for the extension's core functionality.
 
 ## Prerequisites
 
@@ -51,16 +51,22 @@ source "$HOME/bin/chrome_launcher.sh"
 Use the `chrome-ai` command to launch a specific instance of Chrome. This command:
 *   Finds your system Chrome installation (Dev, Canary, or Stable).
 *   Sets up a persistent user profile at `~/.chrome-ai-profile` to cache model downloads.
-*   Enables flags like `PromptApiForGeminiNano`, `WriterApiForGeminiNano`, etc.
+*   Enables Chrome feature flags for all Built-in AI APIs:
+    *   `PromptApiForGeminiNano` (with multimodal input support)
+    *   `WriterApiForGeminiNano`
+    *   `RewriterApiForGeminiNano`
+    *   `SummarizationApiForGeminiNano`
+    *   `ProofreaderApiForGeminiNano`
+    *   `TranslationApi` and `ExperimentalTranslationApi`
+    *   `LanguageDetectionApi`
+    *   `OptimizationGuideOnDeviceModel` (core model infrastructure)
 *   Opens a remote debugging port (default: 9222).
 
-You can pass additional Chrome flags or URLs as arguments.
-
 ```bash
-chrome-ai [url] [flags]
+chrome-ai
 ```
 
-*Note: The first time you use a feature, Chrome may need to download the Gemini Nano model in the background. This can take a few minutes.*
+*Note: The first time you use a feature, Chrome may need to download the Gemini Nano model in the background. This can take a few minutes. You can monitor download progress on the API Status page in the extension's Options.*
 
 ## Building the Extension
 
@@ -86,7 +92,7 @@ If you need to connect to local MCP servers, you can use the `chrome-mcp-proxy` 
 
 ```bash
 # In a new terminal (ensure the launcher is sourced)
-chrome-mcp-proxy [debug_port]
+chrome-mcp-proxy
 ```
 
-This typically runs on port 4000 and connects to the Chrome instance on port 9222 (default). If `chrome-ai` launched on a different port (check its output), pass it as the argument (e.g., `chrome-mcp-proxy 9223`).
+This typically runs on port 4000 and connects to the Chrome instance on port 9222.
