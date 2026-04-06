@@ -1,66 +1,59 @@
-# Feature: MCP Inspector & DevTools
+# Feature: MCP Inspector
 
-The Agentic Web Learning Tool includes **MCP Inspector** and a dedicated **Chrome DevTools Panel** to help you debug interactions between the extension (Client), your MCP Servers, and WebMCP tools.
+The Agentic Web Learning Tool provides two complementary inspection tools: an **MCP Inspector** in the Options page for debugging individual MCP server connections, and a **Chrome DevTools panel** for inspecting all tools (MCP and WebMCP) and their execution across the current page.
 
 ## MCP Inspector (Options Page)
 
-The **MCP Inspector** provides a detailed view of a specific MCP Server connection, allowing you to test resources, prompts, and tools in isolation.
+The MCP Inspector lets you inspect a **specific MCP server** connection in detail. It is located in the **Options Page** under the **MCP** section.
 
-### Accessing the Inspector
+### How to Access
 
-1. Open the Extension Options (Right-click icon -> Options).
-2. Navigate to the **MCP Servers** tab.
-3. Click the **Inspect** button on any connected server card.
+The MCP Inspector tab is **hidden by default** — it activates when you click the **Inspect** button on a connected server card in the [MCP Servers](Feature-MCP-Servers) tab.
 
-![MCP Inspector](images/mcp-inspector.png)
+1.  Open the Extension Options (Right-click icon -> Options).
+2.  Navigate to the **MCP Servers** tab.
+3.  Ensure the server you want to inspect is **connected** (enabled and running).
+4.  Click the **Inspect** button on the server card.
+5.  The sidebar automatically navigates to the **MCP Inspector** tab, now showing the selected server.
 
-### Features
-
-* **Resources**: Inspect available resources and templates, and manage subscriptions.
-* **Prompts**: List and execute server-provided prompts with custom arguments.
-* **Tools**: Explore registered tools and execute them with JSON input validation.
-* **Sampling**: Review and approve "Human-in-the-loop" sampling requests.
-* **Elicitations**: Handle elicitation requests from the server.
-* **Roots**: Configure and manage file system roots exposed to the server.
-* **Auth**: Debug and test authentication flows (e.g., OAuth).
-* **Metadata**: View and update client session metadata.
-* **Ping**: Send manual ping requests to verify server connectivity.
-* **History & Notifications**: A persistent, resizable pane showing the full JSON-RPC message log and server notifications.
-
----
-
-## Chrome DevTools Panel (WebMCP Inspector)
-
-The extension also adds a dedicated panel to Chrome's Developer Tools. This panel is essential for debugging **WebMCP** interactions on the current page, as well as monitoring all tool executions in real-time.
-
-### Accessing the Panel
-
-1. Open Chrome Developer Tools on any webpage (F12 or Right-click -> Inspect).
-2. In the top tab bar of the DevTools pane (where Elements, Console, Network live), click on **Agentic Web Learning Tool** (you may need to click `>>` if it's hidden).
+> **Note**: The Inspect button is disabled if the server is disconnected or reconnecting. Only one server can be inspected at a time — clicking Inspect on a different server switches the inspector to that server.
 
 ### Features
 
-#### 1. Tools Tab
+*   **Request/Response Log**: View the exact JSON-RPC messages exchanged between the Client and the inspected Server.
+*   **Tool List**: Verify which tools the inspected server provides.
+*   **Prompt Testing**: Manually trigger prompts or tools on the inspected server to verify their behavior.
+*   **Model Provider Configuration**: Configure API keys for sampling requests (supports Anthropic, Google, and OpenAI models).
 
-![DevTools Tools Panel](images/devtools-panel-tools.png)
+<!-- Screenshot: YYYY-MM-DD-HH-mm-options-mcp-inspector.png -->
+![MCP Inspector — Options Page](images/options-mcp-inspector.png)
 
-Lists all tools currently available to the agent on the active page. This includes:
+## Chrome DevTools Panel
 
-* **WebMCP Tools**: Generated from interactive elements on the page (e.g., buttons, links, inputs).
-* **MCP Server Tools**: Tools provided by connected external servers.
+The extension registers a dedicated **DevTools panel** (accessible via F12) that provides broader inspection across **all tools on the current page** — both MCP server tools and WebMCP tools.
 
-**Capabilities:**
+### Tool Inspection
 
-* **Filter & Search**: Quickly find tools by name or category.
-* **View Details**: Click on a tool row to see its full schema (description, input arguments).
-* **Manual Execution**: Click the **Run** (Play icon) button to manually execute a tool and see its output immediately. This is crucial for testing if a WebMCP selector is working correctly.
+*   **Tool Table**: View all available tools (MCP server tools, Chrome API tools, and WebMCP tools) with their name, description, type, and category.
+*   **Tool Detail View**: Inspect full tool metadata including `inputSchema` definitions.
+*   **Built-in Tool Definitions**: View the source code of built-in tools (`change_bg_color`, `get_page_title`) in a read-only code editor.
+*   **Tool Execution**: Run individual tools directly from the DevTools panel using the **Run Tool** panel, with parameter input and real-time success/error feedback.
 
-#### 2. Inspector Tab (Event Logs)
+### Code Editor with Breakpoints
 
-![DevTools Inspector Panel](images/devtools-panel-inspector.png)
+The DevTools panel includes a code editor with debugging support:
 
-A real-time log of all events and tool executions.
+*   **Breakpoint Insertion**: Click the gutter next to a line number to insert a `debugger;` statement. The editor uses Babel-powered AST analysis to validate that the breakpoint position is syntactically valid.
+*   **Visual Indicators**: Active breakpoints are highlighted with colored arrows in the gutter.
+*   **Code Validation**: Real-time syntax validation with toast feedback when code changes are invalid.
+*   **Breakpoint Management**: Breakpoints are disabled for built-in (read-only) tools.
 
-* **Event Stream**: Shows a chronological list of actions taken by the agent or manual triggers.
-* **Status Monitoring**: Easily spot failed tool calls or errors.
-* **Payload Inspection**: Click on any log entry to view the full request and response payloads.
+### Event Logging
+
+*   **Event Log**: Track all MCP interactions, tool calls, and WebMCP events in real time. Each entry shows the tool name, timestamp, type (MCP or WebMCP), status (success, error, pending), and duration.
+*   **Filters**: Filter events by type (MCP/WebMCP) and status (success/error/pending).
+*   **Log Detail View**: Click any event to view its full details.
+*   **Responsive Layout**: The DevTools panel includes a collapsible sidebar for navigation on smaller viewports.
+
+<!-- Screenshot: YYYY-MM-DD-HH-mm-devtools-panel.png -->
+![DevTools panel](images/devtools-panel.png)

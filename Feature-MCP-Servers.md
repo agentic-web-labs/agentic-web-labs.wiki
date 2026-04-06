@@ -12,27 +12,53 @@ Examples include:
 
 ## Managing Servers
 
-You can manage your connected servers from the **Options Page** in the sidebar under **MCP** > **MCP Servers**.
-
-![MCP Servers](images/mcp-servers.png)
+You can manage your connected servers from the **Options Page** under the **MCP Servers** tab.
 
 ### Adding a Server
 
 1.  Click **New Server**.
 2.  **Server Name**: Give your server a recognizable name.
-3.  **Transport Type**: Select **Streamable HTTP** or **SSE**.
-4.  **URL**: Enter the URL where your MCP server is running (e.g., `http://localhost:3000/mcp`).
-5.  **Connection Type**: Choose **Direct** or **Via Proxy** depending on your network setup.
-6.  **Authentication**: (Optional) Expand to configure **Custom Headers** (e.g., Authorization tokens) or **OAuth 2.0** flow.
-7.  Click **Connect**.
+3.  **Transport Type**: Select the transport protocol:
+    *   **SSE (Server-Sent Events)**: For streaming, long-lived connections.
+    *   **Streamable HTTP**: Persistent HTTP connections with streaming capabilities.
+    *   **Stateless HTTP**: Each request is independent with no persistent connection state.
+4.  **MCP Server URL**: Enter the URL where your MCP server is running (e.g., `http://localhost:3000/mcp`).
+    *   *Note: You must run your MCP server independently (e.g., in a terminal) and expose it via HTTP.*
+5.  **Connection Type**: Choose between:
+    *   **Direct**: Connects directly to the MCP server (requires CORS configuration on the server).
+    *   **Proxy**: Routes through the MCP Inspector Proxy server.
+6.  Click **Save**.
+
+### Authentication
+
+The server dialog supports multiple authentication methods:
+
+*   **Custom Headers**: Add one or more custom HTTP headers (e.g., `Authorization: Bearer <token>`). Each header can be individually enabled or disabled. Headers can be configured via a form view or raw JSON editor.
+*   **OAuth 2.0**: Configure OAuth authentication with:
+    *   Client ID
+    *   Client Secret (optional)
+    *   Scope (space-separated)
+    *   The extension handles the OAuth flow and stores the resulting token.
+
+### Advanced Configuration
+
+Each server can optionally configure inspector-level settings:
+*   **Request Timeout**: Client-side timeout for MCP requests (default: 300,000 ms).
+*   **Max Total Timeout**: Maximum total timeout for a request (default: 60,000 ms).
+*   **Reset on Progress**: Whether to reset the timeout when progress notifications are received.
+*   **Proxy Address**: Address of the MCP proxy server.
+*   **Proxy Auth Token**: Authentication token for the proxy.
 
 ### Server Status
 
-The dashboard shows the status of each server card:
-*   **Status Indicator**: Displays the number of available tools or an error icon.
-*   **Connect/Disconnect**: Toggle the connection to the server.
-*   **Inspect**: Opens the **MCP Inspector** to debug the server connection and tools.
-*   **Edit**: Modify the server configuration.
+The dashboard shows the status of each server:
+*   **Connected**: The extension is successfully communicating with the server.
+*   **Disconnected**: The connection failed or was closed.
+*   **Tools Count**: How many tools this server is providing to your agent.
+*   **Inspect**: Click the **Inspect** button on a connected server card to open the [MCP Inspector](Feature-MCP-Inspector) for that specific server, where you can view its resources, prompts, tools, and JSON-RPC message logs.
+
+<!-- Screenshot: YYYY-MM-DD-HH-mm-options-mcp-servers.png -->
+![MCP Servers tab](images/options-mcp-servers.png)
 
 ## Using MCP Tools in Chat
 
