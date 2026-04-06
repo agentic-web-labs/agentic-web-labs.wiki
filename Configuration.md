@@ -1,6 +1,6 @@
 # Configuration
 
-To use the Agentic Web Learning Tool effectively, you need to configure your Language Model (LLM) providers and other extension settings.
+The Agentic Web Learning Tool comes with **Browser AI** (Chrome's on-device Gemini Nano) ready to use out of the box — no API keys required. For access to cloud-based models, you can configure additional LLM providers.
 
 ## Accessing Settings
 
@@ -9,77 +9,88 @@ To use the Agentic Web Learning Tool effectively, you need to configure your Lan
 3.  The Options page features a sidebar with the following sections:
     *   **Models**: Configure LLM providers.
     *   **MCP**:
-        *   **MCP Servers**: Manage connections to MCP servers.
-        *   **WebMCP Tools**: Manage and configure tool permissions.
-        *   **MCP Inspector**: Debug MCP interactions.
+        *   **MCP Servers**: Connect to and manage external MCP servers.
+        *   **WebMCP Tools**: Manage browser-side tools exposed to the agent.
+        *   **MCP Inspector**: Inspect a specific MCP server's resources, prompts, and tools (activated by clicking **Inspect** on a server card in the MCP Servers tab).
     *   **Built-in AI**:
-        *   **API Status**: Check the status of Chrome's built-in AI APIs.
-        *   **API Playgrounds**: Experiment with built-in APIs.
-        *   **Workflow Composer**: Create and manage agent workflows.
-    *   **Prompt Commands**: Manage system prompts and commands.
-    *   **Settings** (Footer): General preferences like Theme and Data Management.
+        *   **API Status**: View availability and download status for each Chrome Built-in AI API.
+        *   **API Playgrounds**: Interactive environments for testing the Prompt, Writer, Rewriter, Summarizer, Proofreader, Translator, and Language Detector APIs.
+        *   **Workflow Composer**: Visual node-based editor for creating automated workflows.
+    *   **Prompt Commands**: Manage built-in and custom slash commands.
+    *   **Settings** (Footer): Theme, log level, and data management (export/import/reset).
+
+<!-- Screenshot: YYYY-MM-DD-HH-mm-options-models.png -->
+![Options page — Models tab](images/options-models.png)
 
 ## Model Providers
 
-The extension relies on external LLMs to power the chat and agent capabilities. You must configure at least one provider.
+The extension ships with **Browser AI** (on-device Gemini Nano) as the default provider — it requires no API keys and works immediately. You can optionally configure cloud-based providers for more powerful models.
 
-### Supported Providers & Models
+### Supported Providers
 
-*   **Browser AI**: Uses Chrome's built-in Prompt API (no API key required).
-*   **Anthropic**:
-    *   **Models**: Claude 3.5 Sonnet/Haiku, Claude 3.7 Sonnet, Claude Opus (4/4.1/4.5).
-*   **OpenAI**:
-    *   **Models**: GPT-4o, o1, o3-mini, o3.
-*   **Gemini**:
-    *   **Models**: Gemini 1.5 Pro/Flash, Gemini 2.0 Flash, Gemini 2.5.
+| Provider | Authentication | Example Models |
+|----------|---------------|----------------|
+| **Browser AI** | None (on-device) | `prompt-api` (Chrome Built-in Gemini Nano) |
+| **Anthropic** | API Key | `claude-opus-4-5`, `claude-sonnet-4-5`, `claude-opus-4-1`, `claude-opus-4`, `claude-haiku-4-5` |
+| **OpenAI** | API Key | `gpt-5`, `gpt-4.1`, `gpt-4o`, `o3`, `o1` |
+| **Google Gemini** | API Key | `gemini-2.5-pro`, `gemini-2.5-flash`, `gemini-3-pro-preview`, `gemma-3-27b-it` |
 
-### Setting up a Provider
+**Browser AI** is always available in the Side Panel model selector regardless of API key configuration. It runs entirely on-device using Chrome's built-in Prompt API — no network requests or external accounts needed. See the [Evaluation Environment](Evaluation-Environment) guide for enabling Chrome's AI flags.
+
+Many cloud models support **Extended Thinking** mode, which enables chain-of-thought reasoning. Models with this capability are marked in the provider's model list.
+
+### Setting up a Cloud Provider
 1.  In the Options page, click on the **Models** tab in the sidebar.
-2.  Select your desired provider from the dropdown.
+2.  Expand the provider accordion for your desired provider (Anthropic, OpenAI, or Gemini).
 3.  Enter your **API Key** (stored locally in your browser).
-4.  Select the specific **Model**.
-5.  Click **Save**.
+4.  Select the specific **Model** from the dropdown.
+5.  Optionally configure a **System Prompt** and **Thinking Mode** toggle.
+6.  Click **Save**.
 
-*Note: Your API keys are stored in Chrome's local storage and are never sent to our servers.*
+*Note: Browser AI does not appear in the Models tab since it requires no configuration. Your API keys for cloud providers are stored in Chrome's local storage and are never sent to our servers.*
 
 ## Prompt Commands
 
-Prompt commands allow you to quickly insert pre-defined instructions or system prompts into your chat.
+The **Prompt Commands** tab lets you manage both built-in and custom slash commands available in the Side Panel chat.
 
 ### Built-in Commands
 
-The extension comes with several useful commands ready to use:
-
-*   `/fix-bugs`: Analyze code for bugs and propose fixes.
-*   `/explain-code`: Explain code step-by-step.
-*   `/optimize`: Optimize code for performance/readability.
-*   `/generate-tests`: Write comprehensive unit tests for code.
-*   `/settings`: Open the settings page.
-*   `/clear`: Clear the chat history.
-*   `/help`: Show the available list of commands.
+| Command | Description | Sends to LLM |
+|---------|-------------|:------------:|
+| `/fix-bugs` | Analyze code for bugs and propose fixes | Yes |
+| `/explain-code` | Explain code step-by-step | Yes |
+| `/optimize` | Optimize code for performance/readability | Yes |
+| `/generate-tests` | Write unit tests for code | Yes |
+| `/settings` | Open the settings page | No |
+| `/clear` | Clear chat history | No |
+| `/help` | Show available commands | No |
 
 ### Custom Commands
 
-You can create your own commands to automate repetitive tasks or enforce specific personas.
+You can create your own commands with:
+*   **Name**: The slash command trigger (e.g., `/my-command`).
+*   **Description**: A short description shown in the command list.
+*   **Instructions**: The prompt template sent to the LLM. Use `$ARGUMENTS` as a placeholder for user-provided text.
 
-1.  Navigate to **Prompt Commands** in the Options sidebar.
-2.  Click **New Command**.
-3.  **Name**: The trigger keyword (e.g., `refactor`).
-4.  **Description**: A short help text.
-5.  **Instructions**: The actual prompt text sent to the LLM.
-    *   **Variables**: You can use `$ARGUMENTS` in your instructions. When you type `/refactor myFunc` in the chat, the text `myFunc` will replace `$ARGUMENTS`.
-6.  **Send to LLM**: If checked, the command is sent immediately. If unchecked, it populates the input box for you to edit.
-
-## WebMCP Tools
-
-Access tool configurations under **MCP > WebMCP Tools**.
-
-*   **Tool Permissions**: Enable or disable specific tools (e.g., filesystem access, network requests).
+<!-- Screenshot: YYYY-MM-DD-HH-mm-options-prompt-commands.png -->
+![Prompt Commands tab](images/options-prompt-commands.png)
 
 ## General Settings
 
 Access these settings by clicking **Settings** at the bottom of the sidebar.
 
-*   **Theme**: Toggle between Light, Dark, or System mode.
-*   **System**: Configure logging levels (e.g., Silent, Info, Debug).
-*   **Data Management**: Export configuration or reset extension data.
+### Theme
+*   **Light**: Light color scheme.
+*   **Dark**: Dark color scheme.
+*   **Auto**: Follows your system preference.
+
+### System
+*   **Log Level**: Controls developer log verbosity — `DEBUG`, `WARN`, `ERROR`, or `SILENT` (default).
+
+### Data Management
+*   **Export Configuration**: Creates a timestamped JSON backup of all settings, API keys, MCP configs, workflows, prompt commands, and tool states (`AWL-backup-YYYY-MM-DD-HH-mm.json`).
+*   **Import Configuration**: Restore settings from a previously exported JSON file. Validates the file format and workflow schemas before importing.
+*   **Factory Reset**: Permanently deletes all local storage, API keys, and custom configurations, resetting the extension to its initial state.
+
+<!-- Screenshot: YYYY-MM-DD-HH-mm-options-settings.png -->
+![Settings tab](images/options-settings.png)
