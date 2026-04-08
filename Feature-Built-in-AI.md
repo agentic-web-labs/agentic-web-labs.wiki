@@ -25,15 +25,15 @@ The **API Status** tab (under **Built-in AI** in the Options page) displays the 
 *   **Downloading**: The model is currently being downloaded, with a progress indicator.
 *   **Not Enabled**: The required Chrome flag is not enabled.
 
-<!-- Screenshot: 2026-04-07-05-34-options-api-status.png -->
-<img src="images/2026-04-07-05-34-options-api-status.png" alt="API Status tab" width="1280" />
+<!-- Screenshot: 2026-04-08-21-28-options-api-status.png -->
+<img src="images/2026-04-08-21-28-options-api-status.png" alt="API Status tab" width="1280" />
 
 ## API Playgrounds
 
 The **API Playgrounds** tab provides interactive environments for experimenting with each Built-in AI API.
 
-<!-- Screenshot: 2026-04-07-05-34-options-api-playgrounds.png -->
-<img src="images/2026-04-07-05-34-options-api-playgrounds.png" alt="API Playgrounds overview" width="1280" />
+<!-- Screenshot: 2026-04-08-21-28-options-api-playgrounds.png -->
+<img src="images/2026-04-08-21-28-options-api-playgrounds.png" alt="API Playgrounds overview" width="1280" />
 
 ### Prompt Lab
 
@@ -45,8 +45,8 @@ The Prompt Lab lets you experiment with the **Prompt API** for general-purpose l
 *   **Expected Input Languages**: Specify which languages the input text will be in (English, Spanish, Japanese).
 *   **Expected Output Languages**: Specify which languages the model should respond in.
 
-<!-- Screenshot: 2026-04-07-05-34-playground-prompt-lab.png -->
-<img src="images/2026-04-07-05-34-playground-prompt-lab.png" alt="Prompt Lab playground" width="1280" />
+<!-- Screenshot: 2026-04-08-21-29-playground-prompt-lab.png -->
+<img src="images/2026-04-08-21-29-playground-prompt-lab.png" alt="Prompt Lab playground" width="1280" />
 
 ### Writer's Studio
 
@@ -56,8 +56,8 @@ The Writer's Studio provides access to both the **Writer API** and the **Rewrite
 *   **Rewriter**: Refine existing text with similar tone, length, and format options.
 *   **Output Language**: Select the language for generated content (English, Spanish, Japanese).
 
-<!-- Screenshot: 2026-04-07-05-34-playground-writers-studio.png -->
-<img src="images/2026-04-07-05-34-playground-writers-studio.png" alt="Writer's Studio playground" width="1280" />
+<!-- Screenshot: 2026-04-08-21-29-playground-writers-studio.png -->
+<img src="images/2026-04-08-21-29-playground-writers-studio.png" alt="Writer's Studio playground" width="1280" />
 
 ### Summarization Station
 
@@ -70,8 +70,8 @@ The Summarization Station lets you test the **Summarizer API** with various stra
 *   **Expected Input Languages**: Specify the language(s) of the source text.
 *   **Shared Context**: Provide additional context to guide the summarization.
 
-<!-- Screenshot: 2026-04-07-05-35-playground-summarization-station.png -->
-<img src="images/2026-04-07-05-35-playground-summarization-station.png" alt="Summarization Station playground" width="1280" />
+<!-- Screenshot: 2026-04-08-21-29-playground-summarization-station.png -->
+<img src="images/2026-04-08-21-29-playground-summarization-station.png" alt="Summarization Station playground" width="1280" />
 
 ### Polyglot Panel
 
@@ -81,8 +81,8 @@ The Polyglot Panel provides access to the **Translator API** and **Language Dete
 *   **Translation**: Translate text between supported language pairs.
 *   **Auto-detect Source**: Use the Language Detector to automatically determine the source language before translating.
 
-<!-- Screenshot: 2026-04-07-05-35-playground-polyglot-panel.png -->
-<img src="images/2026-04-07-05-35-playground-polyglot-panel.png" alt="Polyglot Panel playground" width="1280" />
+<!-- Screenshot: 2026-04-08-21-29-playground-polyglot-panel.png -->
+<img src="images/2026-04-08-21-29-playground-polyglot-panel.png" alt="Polyglot Panel playground" width="1280" />
 
 ### Proofreader
 
@@ -90,8 +90,8 @@ The Proofreader playground tests the **Proofreader API** for spelling and gramma
 
 *   **Expected Input Languages**: Specify the language(s) of the text to proofread.
 
-<!-- Screenshot: 2026-04-07-05-35-playground-proofreader.png -->
-<img src="images/2026-04-07-05-35-playground-proofreader.png" alt="Proofreader playground" width="1280" />
+<!-- Screenshot: 2026-04-08-21-29-playground-proofreader.png -->
+<img src="images/2026-04-08-21-29-playground-proofreader.png" alt="Proofreader playground" width="1280" />
 
 ## Language Configuration
 

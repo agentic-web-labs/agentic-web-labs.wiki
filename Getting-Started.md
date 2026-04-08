@@ -77,5 +77,5 @@ Once installed, you should see the Agentic Web Learning Tool icon in your toolba
 2.  **Browser AI** (on-device Gemini Nano) is selected by default — you can start chatting immediately without configuring any API keys. To use cloud-based models (Anthropic, OpenAI, Gemini), see [Configuration](Configuration).
 3.  Right-click the extension icon and select **Options** to access the full settings dashboard.
 
-<!-- Screenshot: 2026-04-07-05-35-side-panel-chat.png -->
-<img src="images/2026-04-07-05-35-side-panel-chat.png" alt="Side Panel chat interface" width="1280" />
+<!-- Screenshot: 2026-04-08-21-29-side-panel-chat.png -->
+<img src="images/2026-04-08-21-29-side-panel-chat.png" alt="Side Panel chat interface" width="1280" />

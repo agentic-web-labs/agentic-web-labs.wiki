@@ -25,8 +25,8 @@ The MCP Inspector tab is **hidden by default** — it activates when you click t
 *   **Prompt Testing**: Manually trigger prompts or tools on the inspected server to verify their behavior.
 *   **Model Provider Configuration**: Configure API keys for sampling requests (supports Anthropic, Google, and OpenAI models).
 
-<!-- Screenshot: 2026-04-07-05-34-options-mcp-inspector.png -->
-<img src="images/2026-04-07-05-34-options-mcp-inspector.png" alt="MCP Inspector — Options Page" width="1280" />
+<!-- Screenshot: 2026-04-08-21-28-options-mcp-inspector.png -->
+<img src="images/2026-04-08-21-28-options-mcp-inspector.png" alt="MCP Inspector — Options Page" width="1280" />
 
 ## Chrome DevTools Panel
 
@@ -55,5 +55,5 @@ The DevTools panel includes a code editor with debugging support:
 *   **Log Detail View**: Click any event to view its full details.
 *   **Responsive Layout**: The DevTools panel includes a collapsible sidebar for navigation on smaller viewports.
 
-<!-- Screenshot: 2026-04-07-05-35-devtools-panel.png -->
-<img src="images/2026-04-07-05-35-devtools-panel.png" alt="DevTools panel" width="1280" />
+<!-- Screenshot: 2026-04-08-21-29-devtools-panel.png -->
+<img src="images/2026-04-08-21-29-devtools-panel.png" alt="DevTools panel" width="1280" />

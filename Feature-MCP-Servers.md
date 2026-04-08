@@ -57,8 +57,8 @@ The dashboard shows the status of each server:
 *   **Tools Count**: How many tools this server is providing to your agent.
 *   **Inspect**: Click the **Inspect** button on a connected server card to open the [MCP Inspector](Feature-MCP-Inspector) for that specific server, where you can view its resources, prompts, tools, and JSON-RPC message logs.
 
-<!-- Screenshot: 2026-04-07-05-34-options-mcp-servers.png -->
-<img src="images/2026-04-07-05-34-options-mcp-servers.png" alt="MCP Servers tab" width="1280" />
+<!-- Screenshot: 2026-04-08-21-28-options-mcp-servers.png -->
+<img src="images/2026-04-08-21-28-options-mcp-servers.png" alt="MCP Servers tab" width="1280" />
 
 ## Using MCP Tools in Chat
 

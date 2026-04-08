@@ -53,8 +53,8 @@ In addition to WebMCP page tools, the extension provides **Chrome API tools** po
 
 Chrome API tools can be individually enabled or disabled from the **WebMCP Tools** tab in the Options page under the Chrome API Built-in Tools section.
 
-<!-- Screenshot: 2026-04-07-05-34-options-webmcp-tools.png -->
-<img src="images/2026-04-07-05-34-options-webmcp-tools.png" alt="WebMCP Tools tab" width="1280" />
+<!-- Screenshot: 2026-04-08-21-28-options-webmcp-tools.png -->
+<img src="images/2026-04-08-21-28-options-webmcp-tools.png" alt="WebMCP Tools tab" width="1280" />
 
 ## Experimental WebMCP Tools
 
